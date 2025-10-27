@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --border-style: 1px solid red;
+}
+
+html {
+  @apply h-full;
+}
+
+body {
+  @apply lg:h-full;
+}
+
+html,
+body {
+  @apply bg-white dark:bg-gray-950;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+*,
+::before,
+::after {
+  @apply border-gray-300 dark:border-gray-800;
+}

@@ -1,0 +1,9 @@
+# NPM
+node_modules
+
+# Build / Runtime
+dist
+vault.json
+
+# System
+.DS_Store

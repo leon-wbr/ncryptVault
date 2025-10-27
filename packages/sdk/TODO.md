@@ -1,0 +1,9 @@
+- Bech32m is likely not a good choice for the serialization; really unnecessary here. We don't need human readable stuff. I am not sure if it provides any safety; but why would it?
+- Figure out the authentication (especially concept): Is there a way to maybe allow more than just the password?
+  - Maybe do store a master key which takes longer to decrypt?
+  - Better Auth integration?
+  - Store KEKs in OAuth-Providers?
+    - Google: Drive
+    - GitHub: Gists
+  - WebAuthn with PRF?
+    - https://blog.millerti.me/2023/01/22/encrypting-data-in-the-browser-using-webauthn/
